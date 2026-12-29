@@ -95,7 +95,7 @@ jobs:
 
       - name: Install Sentry dependencies
         working-directory: sentry
-        run: uv sync --frozen --active
+        run: uv sync --locked --active
 
       - name: Install Sentry editable and start devservices
         run: |
